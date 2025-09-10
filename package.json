@@ -1,0 +1,35 @@
+{
+  "name": "availability-course-js",
+  "version": "1.0.0",
+  "description": "Curso básico de availability en JavaScript con ejemplos prácticos",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test tests/*.test.js",
+    "lint": "eslint src/ tests/",
+    "format": "prettier --write src/ tests/",
+    "example:basic": "node ./src/availability-basics.js",
+    "example:ha": "node ./src/high-availability.js",
+    "example:monitoring": "node ./src/monitoring.js"
+  },
+  "keywords": [
+    "availability",
+    "reliability",
+    "high-availability",
+    "sla",
+    "slo",
+    "monitoring"
+  ],
+  "author": "Availability Course",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.3"
+  }
+}
